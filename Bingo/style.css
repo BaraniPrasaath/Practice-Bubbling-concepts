@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 20px;
+}
+
+.greet {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.noOfPlayer {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#controls {
+  margin-top: 10px;
+}
+
+button {
+  padding: 8px 16px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Boards layout */
+#boards-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.player {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.player h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Bingo board */
+.bingo-board {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  grid-template-rows: repeat(5, 50px);
+  gap: 4px;
+  justify-content: center;
+}
+
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #333;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+/* Filled cells (before game start) */
+.cell:not(:empty) {
+  cursor: default;
+}
+
+/* 🔴 Striked cell */
+.cell.striked {
+  background-color: #d1d1d1;
+  color: #555;
+  text-decoration: line-through;
+}
+
+/* BINGO letters */
+.bingo-letters {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.bingo-letter {
+  font-size: 18px;
+  font-weight: bold;
+  opacity: 0.3;
+}
+
+/* When letter is active (later use) */
+.bingo-letter.active {
+  opacity: 1;
+  color: green;
+}
+
+/* Random number display */
+#displayRandom {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+
+
+
+
+/* .bingo-board {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  grid-template-rows: repeat(5, 60px);
+  gap: 5px;
+  margin: 20px;
+}
+
+.cell {
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+} */

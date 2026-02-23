@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bingo</title>
+    <link rel = "stylesheet" href = "style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="greet">
+            <h1>Welcome to Bingo-Point</h1>
+        </div>
+        <div class="noOfPlayer">
+            <h4>Enter the no of players
+                <input type="number" id="playerCount" min="1" max="4">
+            </h4>
+            <div id="controls">
+                <button id="createBoards_btn">Create Boards</button>
+                <button id="start_btn"></button>
+                <button id="restart_btn">Restart</button>
+            </div>
+        </div>
+        <div id="boards-container"></div>
+        <div id="displayRandom"></div>
+    </div>
+</body>
+
+<script src="script.js"></script>
+
+</html>

@@ -1,0 +1,57 @@
+.result{
+    background-color: aquamarine;
+    display: flex;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px -2px ;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+.result1{
+    background-color: rgb(118, 118, 255);
+
+}
+.result2{
+    background-color: rgb(118, 118, 255);
+}
+.result1, .result2{
+    padding: 5px;
+    border-radius: 8px;
+}
+
+#child{
+    background-color: rgb(255, 140, 46);
+    width: 100px;
+    height: 100px;
+    padding: 50px;
+}
+#parent{
+    background-color: rgb(108, 118, 255);
+    width: 200px;
+    height: 200px;
+    padding: 50px;
+}
+#grandparent{
+    background-color: rgb(174, 255, 108);
+    width: 300px;
+    height: 300px;
+    padding: 50px;
+}
+
+.socialmedia{
+    height: 80px;
+    border: 2px solid black;
+    display: flex;
+    padding: 40px;
+    justify-content: space-around;
+}
+
+.youtube, .instagram, .facebook{
+    background-color: rgb(255, 64, 64);
+    height: 50px;
+    width: 100px;
+    box-shadow: 0 0 8px -2px;
+    padding: 15px;
+    justify-content: center;
+    text-align: center;
+}
